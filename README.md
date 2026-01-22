@@ -1,4 +1,8 @@
-# Premier League Match Predictor
+<img width="400" height="288" alt="image" src="https://github.com/user-attachments/assets/3141e27d-503a-4067-bcf6-77ea1da7f4ba" />
+
+# Premier League Match Predictor         
+  
+
 
 A machine learning project that predicts English Premier League football match outcomes using historical data from 2013-2025.
 
