@@ -6,6 +6,8 @@
 
 A machine learning project that predicts English Premier League football match outcomes using historical data from 2013-2025.
 
+Dataset: https://www.kaggle.com/datasets/ajaxianazarenka/premier-league/data?select=PremierLeague.csv
+
 ## Features
 
 ### Data Processing & Analysis
